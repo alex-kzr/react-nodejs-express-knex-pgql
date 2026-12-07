@@ -11,13 +11,12 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.19.2",
-    "body-parser": "^1.19.0",
-    "create-react-app": "^3.4.1",
-    "express": "^4.17.1",
-    "knex": "^0.21.1",
-    "lodash": "^4.17.15",
-    "pg": "^8.2.1"
+    "axios": "^1.22.0",
+    "body-parser": "^1.20.9",
+    "express": "^4.22.3",
+    "knex": "^3.3.0",
+    "lodash": "^4.18.1",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "concurrently": "^5.2.0"
